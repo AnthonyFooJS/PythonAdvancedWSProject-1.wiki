@@ -1,7 +1,5 @@
 # Raspberry Pi Pico Medication Reminder
 
-![Project Image](project_image.jpg) <!-- Replace with your project image -->
-
 ## Table of Contents
 
 - [Overview](#overview)
